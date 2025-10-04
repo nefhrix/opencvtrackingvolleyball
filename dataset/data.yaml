@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['volleyball', 'volleyball player']
+
+roboflow:
+  workspace: analyticsthangalang
+  project: volleyball-fmsrr
+  version: 1
+  license: Private
+  url: https://app.roboflow.com/analyticsthangalang/volleyball-fmsrr/1
