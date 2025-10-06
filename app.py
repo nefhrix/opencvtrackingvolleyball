@@ -2,7 +2,7 @@ import cv2
 from ultralytics import YOLO
 
 # load model
-model = YOLO('./runs/detect/train8/weights/best.pt')
+model = YOLO('./runs/detect/train9/weights/best.pt')
 
 # video file
 cap = cv2.VideoCapture("vbv2.mp4")  

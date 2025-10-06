@@ -7,7 +7,7 @@ names: ['volleyball', 'volleyball player']
 
 roboflow:
   workspace: analyticsthangalang
-  project: volleyball-fmsrr
+  project: vball-shpfx
   version: 1
   license: Private
-  url: https://app.roboflow.com/analyticsthangalang/volleyball-fmsrr/1
+  url: https://app.roboflow.com/analyticsthangalang/vball-shpfx/1

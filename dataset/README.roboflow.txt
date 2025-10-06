@@ -1,8 +1,8 @@
 
-volleyball - v1 2025-10-04 1:38am
+vball - v1 2025-10-06 6:22pm
 ==============================
 
-This dataset was exported via roboflow.com on October 4, 2025 at 12:38 AM GMT
+This dataset was exported via roboflow.com on October 6, 2025 at 5:25 PM GMT
 
 Roboflow is an end-to-end computer vision platform that helps you
 * collaborate with your team on computer vision projects
@@ -17,12 +17,11 @@ visit https://github.com/roboflow/notebooks
 
 To find over 100k other datasets and pre-trained models, visit https://universe.roboflow.com
 
-The dataset includes 147 images.
+The dataset includes 2997 images.
 Volleyball are annotated in YOLOv8 format.
 
 The following pre-processing was applied to each image:
-* Auto-orientation of pixel data (with EXIF-orientation stripping)
-* Resize to 1920x1080 (Stretch)
+* Resize to 640x640 (Stretch)
 
 No image augmentation techniques were applied.
 
