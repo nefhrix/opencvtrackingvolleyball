@@ -1,0 +1,27 @@
+Streamlit – for creating a web app interface (upload videos, display processed video, show stats)
+
+OpenCV – for video processing, frame extraction, drawing bounding boxes
+
+Ultralytics YOLOv8 – object detection model for tracking volleyballs and players
+
+NumPy / Pandas – for numerical operations and stats calculations
+
+Python – for AI, video processing, and backend logic
+
+YOLOv8 pretrained model – object detection to track ball and players (also maybe train my own model if i have time)
+
+VSCode - for programming
+
+SORT/DeepSORT -  model for tracking objects for continuous motion paths, generate a unique id per frame so i can compute speed and trajectory
+
+NumPY - maths equations, probably some sort of curve for the ball trajectory using co ordinates(?) (learn whatever the hell a parabolic curve is, yes i googled it)
+
+ROBOFLOW or LABELlmg - labelling tool for the dataset i will train a new yolo model on. (this should help with accuraty of players and the ball detection)
+
+SciPy - it literally has curve fitting/trajectory calculation (will for sure work with this.)
+
+JSON - as output?
+
+Ffmpeg - its in opencv but i thought i would list it anyways. makes sure the mp4 videos are encoded correctly to play them back.
+
+centroid - unique add assignment across frames. (deepsort blows)
