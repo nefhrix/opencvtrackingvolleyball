@@ -2,7 +2,7 @@ import cv2
 from ultralytics import YOLO
 from centroid_tracker import CentroidTracker
 # load model
-model = YOLO('./runs/detect/train9/weights/best.pt')
+model = YOLO('./runs/detect/train13/weights/best.pt') # custom model
 
 player_tracker = CentroidTracker(max_lost=30) # max_lost means max number of frames the object or box wasnt detected
 ball_tracker = CentroidTracker(max_lost=5)
